@@ -14,6 +14,7 @@ I am a Java Web Developer with experience in both development and support of web
   - Web development and new technology  
   - Python
   - CI/CD implementation (Ansible/Terraform)
+  - Load balancing/Kafka/Redis
   - Data engineering & visualization / real-world business applications of data
   - Japanese Speaking
 
